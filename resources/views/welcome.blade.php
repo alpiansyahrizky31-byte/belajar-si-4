@@ -10,7 +10,7 @@
     <ul>
         <a href="/profil">profil</a>
         <a href="/about">about</a>
-   
+        <a href="/home">home</a>
     
 </body>
 </html>
